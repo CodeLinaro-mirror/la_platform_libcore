@@ -5,14 +5,13 @@ android-libcore-team+review@google.com
 
 # People who can approve changes for submission; don't send review emails to them
 # unless you know what you're doing.
-dauletz@google.com
+miguelaranda@google.com
 mingaleev@google.com
-nfuller@google.com
-nikitai@google.com
 paulduffin@google.com
-prb@google.com
 rpl@google.com
+sorinbasca@google.com
 vichang@google.com
+vladciorica@google.com
 
 # Don't send these folks any review emails for this project.
 calin@google.com
